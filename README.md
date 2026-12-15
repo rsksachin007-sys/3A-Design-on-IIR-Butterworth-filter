@@ -103,6 +103,7 @@ xlabel('Normalized Digital Frequency (w / \pi)');
 ylabel('Magnitude');
 
 title('Butterworth IIR LPF (Bilinear Transformation - Linear Gain)');
+
 CALCULATION
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1ff569ff-7035-4b79-8408-db6c305382cb" />
